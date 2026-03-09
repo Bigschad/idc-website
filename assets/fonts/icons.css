@@ -1,0 +1,31 @@
+/* Font Awesome Icons - Minimal CSS for this project */
+
+/* Import from Google Fonts alternative */
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+/* Icon base styles */
+.icon-link i,
+.utility-item i,
+.stats-header i,
+.stats-divider i {
+    font-family: 'Font Awesome 6 Free', 'Font Awesome 6 Brands', sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Clock icon */
+.fa-clock:before { content: "🕐"; }
+
+/* Phone icon */
+.fa-phone:before { content: "📞"; }
+
+/* Shopping cart icon */
+.fa-shopping-cart:before { content: "🛒"; }
+
+/* Arrow right icon */
+.fa-arrow-right:before { content: "→"; }
+
+/* Social media icons */
+.fa-linkedin-in:before { content: "in"; }
+.fa-twitter:before { content: "𝕏"; }
+.fa-google-plus-g:before { content: "G+"; }
